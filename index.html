@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="id">
 <head>
+<meta name="google-site-verification" content="KoBoekFS_i26c6LRVPBRmuJwx9fb7odh_B0TLpbXGDk" />
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="GARUDA DEFENSE: ensiklopedia edukasi korps, organisasi, sejarah, dan sarana pendukung TNI serta Polri.">
 <title>GARUDA DEFENSE — Ensiklopedia Indonesia</title>
@@ -181,4 +182,5 @@ function activate(id){pages.forEach(p=>p.classList.toggle('hidden',p.id!==id));t
 tabs.forEach(t=>t.addEventListener('click',()=>activate(t.dataset.page)));
 function filter(){const p=pages.find(x=>!x.classList.contains('hidden'));const term=q.value.trim().toLowerCase();let n=0;p.querySelectorAll('.item').forEach(x=>{const ok=x.textContent.toLowerCase().includes(term);x.classList.toggle('hidden',!ok);if(ok)n++;});empty.classList.toggle('hidden',!term||n>0);}
 q.addEventListener('input',filter);document.getElementById('reset').addEventListener('click',()=>{q.value='';filter();q.focus();});
+</script></body></html>q.focus();});
 </script></body></html>
